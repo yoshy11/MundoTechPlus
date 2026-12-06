@@ -1,0 +1,13 @@
+{
+  "brand": "MUNDO TECH PLUS",
+  "category": "NOTICIAS TECNOLÓGICAS",
+  "title": "TÍTULO DE LA NOTICIA",
+  "summary": "Resumen breve de la noticia.",
+  "points": [
+    "Primer dato importante",
+    "Segundo dato importante",
+    "Tercer dato importante"
+  ],
+  "narration": "¡Hola! Bienvenidos a Mundo Tech Plus, tu espacio para descubrir lo último del mundo tecnológico. Aquí irá la narración completa de la noticia. Gracias por acompañarnos. Síguenos para descubrir más novedades tecnológicas.",
+  "max_duration_seconds": 60
+}

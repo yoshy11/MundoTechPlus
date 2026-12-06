@@ -6,6 +6,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
   spring,
+  staticFile,
 } from "remotion";
 
 export type VideoProps = {
@@ -67,7 +68,7 @@ export const MundoTechVideo: React.FC<VideoProps> = ({
         overflow: "hidden",
       }}
     >
-      {audioSrc ? <Audio src={audioSrc} /> : null}
+      {audioSrc ? <Audio src={staticFile(audioSrc)} /> : null}
 
       <AbsoluteFill
         style={{
