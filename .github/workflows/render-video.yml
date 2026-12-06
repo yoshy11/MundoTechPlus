@@ -19,7 +19,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 video_studio/scripts/list_tts_voices.py
-
+      - name: Generar voz de prueba con Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 video_studio/scripts/generate_tts_test.py
       - name: Preparar Node.js
         uses: actions/setup-node@v4
         with:
