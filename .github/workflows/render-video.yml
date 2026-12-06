@@ -15,6 +15,11 @@ jobs:
       - name: Descargar proyecto
         uses: actions/checkout@v4
 
+      - name: Consultar catálogo de voces Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 video_studio/scripts/list_tts_voices.py
+
       - name: Preparar Node.js
         uses: actions/setup-node@v4
         with:
