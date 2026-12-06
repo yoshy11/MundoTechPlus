@@ -20,7 +20,7 @@ payload = {
             "text": (
                 "Hola, bienvenido a Mundo Tech Plus. "
                 "Hoy descubrirás las novedades más importantes "
-                "del mundo de la tecnología y la inteligencia artificial.",
+                "del mundo de la tecnología y la inteligencia artificial."
             ),
             "annotations": [{
                 "type": "speech_metadata",
