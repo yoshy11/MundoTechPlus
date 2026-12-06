@@ -8,41 +8,31 @@ if not api_key:
     raise SystemExit("ERROR: falta GEMINI_API_KEY")
 
 params = urllib.parse.urlencode([
-    ("gender", "male"),
-    ("pitch", "low"),
-    ("context", "News"),
     ("type", "prebuilt"),
     ("page_size", "1000"),
 ])
 
 url = "https://generativelanguage.googleapis.com/v1beta/voices?" + params
-request = urllib.request.Request(
-    url,
-    headers={"x-goog-api-key": api_key}
-)
+request = urllib.request.Request(url, headers={"x-goog-api-key": api_key})
 
 try:
     with urllib.request.urlopen(request, timeout=45) as response:
         data = json.loads(response.read().decode("utf-8"))
 
-    voices = [
-        voice for voice in data.get("voices", [])
-        if str(voice.get("language_code", "")).lower().startswith("es")
-    ]
+    voices = data.get("voices", [])
+    print(f"TOTAL DE VOCES: {len(voices)}")
 
-    if not voices:
-        print("No se encontraron voces españolas con esos filtros.")
-    else:
-        for voice in voices:
-            print(
-                f"ID: {voice.get('id')} | "
-                f"Nombre: {voice.get('display_name')} | "
-                f"Idioma: {voice.get('language_code')} | "
-                f"Acento: {voice.get('accent')} | "
-                f"Género: {voice.get('gender')} | "
-                f"Tono: {voice.get('pitch')} | "
-                f"Descripción: {voice.get('description')}"
-            )
+    for voice in voices:
+        print(json.dumps({
+            "id": voice.get("id"),
+            "display_name": voice.get("display_name"),
+            "language_code": voice.get("language_code"),
+            "language_codes": voice.get("language_codes"),
+            "gender": voice.get("gender"),
+            "pitch": voice.get("pitch"),
+            "accent": voice.get("accent"),
+            "description": voice.get("description"),
+        }, ensure_ascii=False))
 
 except Exception as error:
     raise SystemExit(f"Error consultando voces: {error}")
