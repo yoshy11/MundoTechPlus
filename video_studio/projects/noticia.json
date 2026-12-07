@@ -1,13 +1,13 @@
 {
   "brand": "MUNDO TECH PLUS",
-  "category": "NOTICIAS TECNOLÓGICAS",
-  "title": "TÍTULO DE LA NOTICIA",
-  "summary": "Resumen breve de la noticia.",
+  "category": "LANZAMIENTOS SAMSUNG",
+  "title": "SAMSUNG PRESENTA EL GALAXY Z FOLD8 ULTRA",
+  "summary": "Samsung lanza su nuevo plegable premium con pantalla de 8 pulgadas, cámara de 200 megapíxeles y nuevas funciones inteligentes.",
   "points": [
-    "Primer dato importante",
-    "Segundo dato importante",
-    "Tercer dato importante"
+    "Pantalla plegable principal de 8 pulgadas",
+    "Cámara principal de 200 MP con HDR",
+    "Batería de 5000 mAh y carga rápida de 45 W"
   ],
-  "narration": "¡Hola! Bienvenidos a Mundo Tech Plus, tu espacio para descubrir lo último del mundo tecnológico. Aquí irá la narración completa de la noticia. Gracias por acompañarnos. Síguenos para descubrir más novedades tecnológicas.",
+  "narration": "¡Hola! Bienvenidos a Mundo Tech Plus, tu espacio para descubrir lo último del mundo tecnológico. Samsung ha presentado el Galaxy Z Fold8 Ultra, uno de sus plegables más avanzados hasta la fecha. Su pantalla principal alcanza las 8 pulgadas, ofreciendo más espacio para trabajar, jugar y disfrutar de contenido. En fotografía incorpora una cámara principal de 200 megapíxeles con HDR y un ultra gran angular de 50 megapíxeles. También integra una batería de 5000 miliamperios hora y carga rápida de 45 vatios. Su diseño desplegado tiene apenas 4,1 milímetros de grosor y pesa 215 gramos. ¿Qué te parece este nuevo plegable de Samsung? Déjanos tu opinión. Gracias por acompañarnos y síguenos en Mundo Tech Plus para descubrir más novedades tecnológicas.",
   "max_duration_seconds": 60
 }
